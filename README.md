@@ -69,17 +69,53 @@ Building NextShop's Phase 2: the catalog and order services that replace its dem
 
 ### 🛠️ Stack
 
-```text
-Frontend       : React.js, Next.js, TypeScript, JavaScript (ES6+), Redux Toolkit, Zustand,
-                 Micro-Frontends, Design Systems & Theming, Tailwind CSS, Material UI,
-                 Ant Design, Vite, Webpack
-Backend & Data : Node.js, Express, GraphQL, REST APIs, gRPC, PostgreSQL, SQL, MongoDB (Mongoose)
-Cloud & DevOps : AWS, Docker, CI/CD, GitHub Actions, GitLab
-Quality        : Jest, Vitest, React Testing Library, Cypress, Playwright, Sentry, SonarQube
-Security       : SOC 2, SSO, penetration testing & remediation (Burp Suite)
-AI tooling     : Claude Code, Cursor, GitHub Copilot, Claude Design
-Leadership     : System design, architecture, mentoring, code reviews, Agile (Scrum, Kanban)
-```
+**Frontend**<br>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+<img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux Toolkit">
+<img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge" alt="Zustand">
+<img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS">
+<img src="https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white" alt="Material UI">
+<img src="https://img.shields.io/badge/Ant_Design-0170FE?style=for-the-badge&logo=antdesign&logoColor=white" alt="Ant Design">
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite">
+<img src="https://img.shields.io/badge/Webpack-1C78C0?style=for-the-badge&logo=webpack&logoColor=white" alt="Webpack">
+
+**Backend & data**<br>
+<img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express">
+<img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL">
+<img src="https://img.shields.io/badge/REST_APIs-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white" alt="REST APIs">
+<img src="https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge" alt="gRPC">
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
+<img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose">
+
+**Cloud & DevOps**<br>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
+<img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab">
+
+**Quality**<br>
+<img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" alt="Jest">
+<img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest">
+<img src="https://img.shields.io/badge/React_Testing_Library-E33332?style=for-the-badge&logo=testinglibrary&logoColor=white" alt="React Testing Library">
+<img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=69D3A7" alt="Cypress">
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge" alt="Playwright">
+<img src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white" alt="Sentry">
+<img src="https://img.shields.io/badge/SonarQube-126ED3?style=for-the-badge&logo=sonarqubeserver&logoColor=white" alt="SonarQube">
+
+**AI tooling**<br>
+<img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code">
+<img src="https://img.shields.io/badge/Claude_Design-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Design">
+<img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor">
+<img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot">
+
+**Also:** micro-frontends, design systems & theming, SQL, CI/CD<br>
+**Security:** SOC 2, SSO, penetration testing & remediation (Burp Suite)<br>
+**Leadership:** system design, architecture, mentoring, code reviews, Agile (Scrum, Kanban)
 
 ### 🎓 Certifications
 
