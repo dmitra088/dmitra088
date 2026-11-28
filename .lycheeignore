@@ -1,0 +1,4 @@
+# LinkedIn and LeetCode block automated requests, so the link check can't judge them.
+^https://www\.linkedin\.com/
+^https://leetcode\.com/
+^mailto:

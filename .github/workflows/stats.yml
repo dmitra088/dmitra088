@@ -1,0 +1,44 @@
+# Redraws the stats and top-languages cards in assets/ every day and commits them when they change.
+# GITHUB_TOKEN sees public data only. Add a read-only STATS_TOKEN secret to count private repositories too.
+name: stats
+
+on:
+  schedule:
+    - cron: "23 3 * * *" # 03:23 UTC daily
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/stats.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stats
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Render the cards
+        env:
+          GH_TOKEN: ${{ secrets.STATS_TOKEN || github.token }}
+          INCLUDE_PRIVATE: ${{ secrets.STATS_TOKEN != '' && '1' || '' }}
+        run: node scripts/render-stats.mjs
+      - name: Commit the cards if they changed
+        run: |
+          if git diff --quiet -- assets; then
+            echo "The cards haven't changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git commit -m "Refresh the stats cards"
+          git push
