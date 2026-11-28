@@ -70,14 +70,15 @@ Building NextShop's Phase 2: the catalog and order services that replace its dem
 ### 🛠️ Stack
 
 ```text
-Frontend          : React.js, Next.js, TypeScript, JavaScript (ES6+), Redux Toolkit, Zustand, Micro-Frontends,
-                    Design Systems & Theming, Tailwind CSS, Material UI, Ant Design, Vite, Webpack
-Backend & Data    : Node.js, Express, GraphQL, REST APIs, gRPC, PostgreSQL, SQL, MongoDB (Mongoose)
-Cloud & DevOps    : AWS, Docker, CI/CD, GitHub Actions, GitLab
-Quality           : Jest, Vitest, React Testing Library, Cypress, Playwright, Sentry, SonarQube
-Security          : SOC 2, SSO, penetration testing & remediation (Burp Suite)
-AI tooling        : Claude Code, Cursor, GitHub Copilot, Claude Design
-Leadership        : System design, software architecture, mentoring, code reviews, Agile delivery (Scrum, Kanban)
+Frontend       : React.js, Next.js, TypeScript, JavaScript (ES6+), Redux Toolkit, Zustand,
+                 Micro-Frontends, Design Systems & Theming, Tailwind CSS, Material UI,
+                 Ant Design, Vite, Webpack
+Backend & Data : Node.js, Express, GraphQL, REST APIs, gRPC, PostgreSQL, SQL, MongoDB (Mongoose)
+Cloud & DevOps : AWS, Docker, CI/CD, GitHub Actions, GitLab
+Quality        : Jest, Vitest, React Testing Library, Cypress, Playwright, Sentry, SonarQube
+Security       : SOC 2, SSO, penetration testing & remediation (Burp Suite)
+AI tooling     : Claude Code, Cursor, GitHub Copilot, Claude Design
+Leadership     : System design, architecture, mentoring, code reviews, Agile (Scrum, Kanban)
 ```
 
 ### 🎓 Certifications

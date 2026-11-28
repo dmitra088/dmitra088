@@ -14,7 +14,7 @@ export const THEMES = {
   dark: { bg: "#0d1117", border: "#30363d", title: "#58a6ff", text: "#e6edf3", muted: "#9198a1", track: "#21262d" },
 };
 const FONT = "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif";
-const WIDTH = 440;
+const WIDTH = 400; // two cards side by side fit GitHub's profile README column
 const HEIGHT = 170;
 const OTHER_COLOR = "#8b949e";
 const ROW_COLORS = ["#2da44e", "#0969da", "#8250df", "#bf8700"];
@@ -62,10 +62,10 @@ export function renderStatsCard(stats, theme) {
   const t = THEMES[theme];
   const rows = [
     ["Contributions in the last year", stats.contributions],
-    ["Commits in the last year", stats.commits],
-    ["Pull requests in the last year", stats.pullRequests],
+    ["Commits, all time", stats.commits],
     [stats.includePrivate ? "Repositories" : "Public repositories", stats.repositories],
     ["Stars earned", stats.stars],
+    ["Pull requests in the last year", stats.pullRequests],
   ]
     .filter(([, value]) => value > 0)
     .slice(0, 4);
@@ -99,7 +99,7 @@ export function renderLanguagesCard(stats, theme) {
     return rect;
   });
   const legend = langs.map((l, i) => {
-    const lx = i % 2 === 0 ? 24 : 228;
+    const lx = i % 2 === 0 ? 24 : 208;
     const ly = 96 + Math.floor(i / 2) * 26;
     return [
       `  <circle cx="${lx + 5}" cy="${ly - 5}" r="5" fill="${escapeXml(l.color)}"/>`,
@@ -129,18 +129,20 @@ async function graphql(token, query, variables) {
   return json.data;
 }
 
-const QUERY = `query ($login: String!, $from: DateTime!, $to: DateTime!, $after: String, $privacy: RepositoryPrivacy) {
+// The commit count comes from each repository's default-branch history, filtered to commits GitHub links to this
+// user, so it doesn't depend on how the profile's contribution graph is configured.
+const QUERY = `query ($login: String!, $userId: ID!, $from: DateTime!, $to: DateTime!, $after: String, $privacy: RepositoryPrivacy) {
   user(login: $login) {
     name
     contributionsCollection(from: $from, to: $to) {
       contributionCalendar { totalContributions }
-      totalCommitContributions
       totalPullRequestContributions
     }
     repositories(first: 100, after: $after, ownerAffiliations: OWNER, isFork: false, privacy: $privacy) {
       pageInfo { hasNextPage endCursor }
       nodes {
         stargazerCount
+        defaultBranchRef { target { ... on Commit { history(author: { id: $userId }) { totalCount } } } }
         languages(first: 10, orderBy: { field: SIZE, direction: DESC }) { edges { size node { name color } } }
       }
     }
@@ -151,12 +153,15 @@ export async function fetchStats({ token, login, includePrivate }) {
   const to = new Date();
   const from = new Date(to);
   from.setUTCFullYear(to.getUTCFullYear() - 1);
+  const who = await graphql(token, `query ($login: String!) { user(login: $login) { id } }`, { login });
+  if (!who.user) throw new Error(`There's no GitHub user called ${login}`);
   const repos = [];
   let after = null;
   let user;
   do {
     const data = await graphql(token, QUERY, {
       login,
+      userId: who.user.id,
       from: from.toISOString(),
       to: to.toISOString(),
       after,
@@ -173,7 +178,7 @@ export async function fetchStats({ token, login, includePrivate }) {
     login,
     includePrivate,
     contributions: c.contributionCalendar.totalContributions,
-    commits: c.totalCommitContributions,
+    commits: repos.reduce((total, r) => total + (r.defaultBranchRef?.target?.history?.totalCount ?? 0), 0),
     pullRequests: c.totalPullRequestContributions,
     repositories: repos.length,
     stars: repos.reduce((total, r) => total + r.stargazerCount, 0),

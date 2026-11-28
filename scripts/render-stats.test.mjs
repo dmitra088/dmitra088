@@ -43,7 +43,7 @@ test("the stats card leaves out rows whose value is 0", () => {
   assert.match(svg, />1,102</);
   assert.match(svg, /Public repositories/);
   assert.doesNotMatch(svg, /Stars earned/);
-  assert.doesNotMatch(svg, /Commits in the last year/);
+  assert.doesNotMatch(svg, /Commits, all time/);
 });
 
 test("the stats card says so when there's nothing to show", () => {
