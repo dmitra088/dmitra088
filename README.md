@@ -59,7 +59,7 @@ origin, deployed by GitHub Actions. **[Live demo](https://140-245-254-0.sslip.io
 | [**auth-service**](https://github.com/dmitra088/nextshop-auth-service) · [**catalog-service**](https://github.com/dmitra088/nextshop-catalog-service) · [**order-service**](https://github.com/dmitra088/nextshop-order-service) | Express 5 + PostgreSQL 17 microservices | Better Auth with Google and email sign-in · a database per service · Drizzle migrations |
 | [**web-kit**](https://github.com/dmitra088/nextshop-web-kit) · [**service-kit**](https://github.com/dmitra088/nextshop-service-kit) | Shared kits for the zones and the services | Versioned on GitHub Packages and pinned exactly by every consumer |
 
-Every app, service and kit lints, type-checks, tests (Vitest) and builds in CI on each push.
+Every app, service and kit lints, type-checks, tests (Vitest) and builds in CI on every pull request.
 
 ### 🔭 Currently
 
