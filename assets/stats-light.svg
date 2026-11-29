@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="170" viewBox="0 0 400 170" role="img" aria-labelledby="title">
-  <title id="title">dmitra088&apos;s GitHub stats</title>
+  <title id="title">Debjoy Mitra&apos;s GitHub stats</title>
   <rect x="0.5" y="0.5" width="399" height="169" rx="10" fill="#ffffff" stroke="#d0d7de"/>
-  <text x="24" y="38" fill="#0969da" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="600">dmitra088&apos;s GitHub stats</text>
+  <text x="24" y="38" fill="#0969da" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16" font-weight="600">Debjoy Mitra&apos;s GitHub stats</text>
   <circle cx="30" cy="67" r="4" fill="#2da44e"/>
   <text x="44" y="72" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14">Contributions in the last year</text>
-  <text x="376" y="72" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="end">116</text>
+  <text x="376" y="72" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="end">155</text>
   <circle cx="30" cy="93" r="4" fill="#0969da"/>
   <text x="44" y="98" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14">Commits, all time</text>
-  <text x="376" y="98" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="end">119</text>
+  <text x="376" y="98" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="end">131</text>
   <circle cx="30" cy="119" r="4" fill="#8250df"/>
   <text x="44" y="124" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14">Public repositories</text>
   <text x="376" y="124" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="end">12</text>
   <circle cx="30" cy="145" r="4" fill="#bf8700"/>
   <text x="44" y="150" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14">Pull requests in the last year</text>
-  <text x="376" y="150" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="end">1</text>
+  <text x="376" y="150" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="end">10</text>
 </svg>
