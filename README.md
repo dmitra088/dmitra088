@@ -26,7 +26,7 @@
 
 ---
 
-### 👋 About
+### About
 
 Staff / Lead Software Engineer with 13+ years building banking, fintech, e-commerce, healthcare and construction-tech
 SaaS platforms for Wells Fargo, Intuit QuickBooks, Fiserv, Ticketmaster, Change Healthcare and ConstructivIQ. I've led
