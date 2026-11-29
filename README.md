@@ -61,6 +61,12 @@ origin, deployed by GitHub Actions. **[Live demo](https://140-245-254-0.sslip.io
 
 Every app, service and kit lints, type-checks, tests (Vitest) and builds in CI on every pull request.
 
+### 🔭 Currently
+
+Building NextShop's Phase 2: the catalog and order services that replace its demo data.
+
+---
+
 ### Client sample: [Frutta](https://github.com/dmitra088/frutta-app)
 
 A sample customer app I built for a client: fresh juices, daily specials, weekly menus, event catering and live order
@@ -73,10 +79,6 @@ every screen works without a server. [Repository](https://github.com/dmitra088/f
 | Screens | 20 screens: onboarding, login, home, products, cart and checkout, weekly menu, events and packages, order history, live order status, invoices, profile, notifications and feedback |
 | Architecture | Expo Router with protected route groups, a right-side drawer and bottom tabs · feature modules · TanStack Query for server state and Zustand for client state |
 | Quality | Strict TypeScript with the React Compiler · 25 Jest + React Native Testing Library tests that drive the real router |
-
-### 🔭 Currently
-
-Building NextShop's Phase 2: the catalog and order services that replace its demo data.
 
 ---
 
