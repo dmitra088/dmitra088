@@ -45,7 +45,7 @@ The full story is on [LinkedIn](https://www.linkedin.com/in/debjoy-mitra/) and m
 
 ---
 
-### 🚀 Featured project: [NextShop](https://github.com/dmitra088/nextshop-infra)
+### Featured project: [NextShop](https://github.com/dmitra088/nextshop-infra)
 
 A demo shop built as **Next.js 16 multi-zone microfrontends** with **Express 5 + PostgreSQL** services behind one
 origin, deployed by GitHub Actions. **[Live demo](https://140-245-254-0.sslip.io)** ·
@@ -67,7 +67,7 @@ Building NextShop's Phase 2: the catalog and order services that replace its dem
 
 ---
 
-### 🛠️ Stack
+### Stack
 
 **Frontend**<br>
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
@@ -117,14 +117,14 @@ Building NextShop's Phase 2: the catalog and order services that replace its dem
 **Security:** SOC 2, SSO, penetration testing & remediation (Burp Suite)<br>
 **Leadership:** system design, architecture, mentoring, code reviews, Agile (Scrum, Kanban)
 
-### 🎓 Certifications
+### Certifications
 
 - AWS Certified Cloud Practitioner, Amazon Web Services (Nov 2025)
 - Google AI Essentials, Google (Oct 2024)
 
 ---
 
-### 📫 Contact
+### Contact
 
 - **LinkedIn:** [linkedin.com/in/debjoy-mitra](https://www.linkedin.com/in/debjoy-mitra/)
 - **Portfolio:** [dmitra088.github.io](https://dmitra088.github.io)
