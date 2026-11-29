@@ -31,7 +31,11 @@ jobs:
       - name: Check the README's links
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
-          args: --no-progress --max-retries 3 --accept 200,204,206,429 README.md
+          # GitHub answers file pages (/blob/) from CI runners with 503, so those links are checked as raw files.
+          args: >-
+            --no-progress --max-retries 3 --accept 200,204,206,429
+            --remap '^https://github.com/([^/]+)/([^/]+)/blob/(.+) https://raw.githubusercontent.com/$1/$2/$3'
+            README.md
           fail: true
         env:
           GITHUB_TOKEN: ${{ github.token }}
