@@ -32,7 +32,7 @@ Staff / Lead Software Engineer with 13+ years building banking, fintech, e-comme
 SaaS platforms for Wells Fargo, Intuit QuickBooks, Fiserv, Ticketmaster, Change Healthcare and ConstructivIQ. I've led
 teams of up to 8 engineers, owning system design, React.js/TypeScript architecture and SOC 2 compliance.
 
-### 📈 Career highlights
+### Career highlights
 
 - **Cut release cycles by 80%** with the micro-frontend architecture I proposed for Wells Fargo's AIMS modernization
 - **Raised test coverage from 5% to 90% in 30 days** with AI-assisted testing at ConstructivIQ
