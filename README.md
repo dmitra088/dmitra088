@@ -1,7 +1,7 @@
 <h1 align="center">Debjoy Mitra</h1>
 
 <p align="center">
-  <b>Full-Stack Engineer · React · Next.js · Node.js · AWS</b><br>
+  <b>Full-Stack Engineer · React · React Native · Next.js · Node.js · AWS</b><br>
   <i>13+ years building banking, fintech, e-commerce, healthcare and construction-tech SaaS · Bengaluru, India</i>
 </p>
 
@@ -48,18 +48,21 @@ The full story is on [LinkedIn](https://www.linkedin.com/in/debjoy-mitra/) and m
 ### Featured project: [NextShop](https://github.com/dmitra088/nextshop-infra)
 
 A demo shop built as **Next.js 16 multi-zone microfrontends** with **Express 5 + PostgreSQL** services behind one
-origin, deployed by GitHub Actions. **[Live demo](https://140-245-254-0.sslip.io)** ·
+origin, deployed by GitHub Actions, plus a **React Native app** for iOS and Android on the same APIs.
+**[Live demo](https://140-245-254-0.sslip.io)** ·
 [Architecture](https://github.com/dmitra088/nextshop-infra/blob/main/docs/architecture.md) ·
-[All ten repos](https://github.com/dmitra088/nextshop-infra#repos)
+[All eleven repos](https://github.com/dmitra088/nextshop-infra#repos)
 
 | Repositories | What they are | Highlights |
 |---|---|---|
 | [**nextshop-infra**](https://github.com/dmitra088/nextshop-infra) | Workspace root: Caddy gateway, CloudFormation stack, reusable deploy workflow, Playwright e2e tests, docs | One origin for 4 zones and 3 services · AWS deploys over OIDC with no stored keys · daily smoke test |
 | [**storefront**](https://github.com/dmitra088/nextshop-storefront) · [**checkout**](https://github.com/dmitra088/nextshop-checkout) · [**account**](https://github.com/dmitra088/nextshop-account) · [**admin**](https://github.com/dmitra088/nextshop-admin) | Four Next.js 16 zones (React, Tailwind CSS) | 22 screens in light and dark · one shared session, no CORS |
+| [**mobile**](https://github.com/dmitra088/nextshop-mobile) | React Native app for iOS and Android (Expo SDK 58, Expo Router, TypeScript) | Sign-in sheet that returns you to where you were · real sign-in and catalog APIs · light and dark |
 | [**auth-service**](https://github.com/dmitra088/nextshop-auth-service) · [**catalog-service**](https://github.com/dmitra088/nextshop-catalog-service) · [**order-service**](https://github.com/dmitra088/nextshop-order-service) | Express 5 + PostgreSQL 17 microservices | Better Auth with Google and email sign-in · a database per service · Drizzle migrations |
 | [**web-kit**](https://github.com/dmitra088/nextshop-web-kit) · [**service-kit**](https://github.com/dmitra088/nextshop-service-kit) | Shared kits for the zones and the services | Versioned on GitHub Packages and pinned exactly by every consumer |
 
-Every app, service and kit lints, type-checks, tests (Vitest) and builds in CI on every pull request.
+Every app, service and kit lints, type-checks, tests (Vitest, or Jest for the mobile app) and builds in CI on every
+pull request.
 
 ### 🔭 Currently
 
@@ -96,6 +99,10 @@ every screen works without a server. [Repository](https://github.com/dmitra088/f
 <img src="https://img.shields.io/badge/Ant_Design-0170FE?style=for-the-badge&logo=antdesign&logoColor=white" alt="Ant Design">
 <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite">
 <img src="https://img.shields.io/badge/Webpack-1C78C0?style=for-the-badge&logo=webpack&logoColor=white" alt="Webpack">
+
+**Mobile**<br>
+<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native">
+<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo">
 
 **Backend & data**<br>
 <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
